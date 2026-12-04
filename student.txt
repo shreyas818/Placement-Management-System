@@ -1,6 +1,14 @@
+  GNU nano 9.2          student.txt
 Student Name: Rahul
 Student ID: 101
 Department: Computer Science
 CGPA: 7.5
 Eligibility Status: Eligible
 Skills: Python, Java, SQL
+Student Name: Rahul
+Student ID: 101
+Department: Computer Science
+CGPA: 8.2
+Eligibility Status: Not Eligible
+Skills: Python, Java, SQL,HTML
+
