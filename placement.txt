@@ -1,0 +1,5 @@
+Placement Drive: 2026
+Company: Infosys
+Eligible Students: Computer Science
+Selection Process: Aptitude, Technical Interview, HR Interview
+Placement Status: Registration Open
