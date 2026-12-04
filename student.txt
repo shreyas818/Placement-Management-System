@@ -11,4 +11,6 @@ Department: Computer Science
 CGPA: 8.2
 Eligibility Status: Not Eligible
 Skills: Python, Java, SQL,HTML
-
+Profile Summary: Final year Computer Science student
+Career Interest: Software Development
+Preferred Location: Bengaluru
