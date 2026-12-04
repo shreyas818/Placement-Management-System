@@ -1,0 +1,5 @@
+Company Name: Infosys
+Location: Bengaluru
+Job Role: Software Developer
+Required CGPA: 7.0
+Required Skills: Java, Python
