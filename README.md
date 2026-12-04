@@ -9,3 +9,14 @@ Features:
 - Company details management
 - Placement eligibility tracking
 - Placement status monitoring
+
+## GitHub Synchronization
+
+This project uses GitHub for remote repository management.
+
+Features:
+- Student profile management
+- Company job management
+- Placement application tracking
+- Placement notifications
+- Remote branch synchronization
