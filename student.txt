@@ -1,0 +1,6 @@
+Student Name: Rahul
+Student ID: 101
+Department: Computer Science
+CGPA: 7.5
+Eligibility Status: Eligible
+Skills: Python, Java, SQL
