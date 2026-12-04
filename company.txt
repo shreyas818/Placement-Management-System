@@ -3,3 +3,8 @@ Location: Bengaluru
 Job Role: Software Developer
 Required CGPA: 7.0
 Required Skills: Java, Python
+Available Job Role: Software Engineer
+Job Type: Full Time
+Salary: 5 LPA
+Required Skills: Java, Python, SQL
+Application Status: Open
