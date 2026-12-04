@@ -1,4 +1,4 @@
-# Placement Management System
+# Placement Management System - Student Profile
 
 This project manages student placement activities.
 
