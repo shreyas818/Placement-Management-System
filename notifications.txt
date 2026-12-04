@@ -1,0 +1,13 @@
+Placement Notification System
+
+Notification 1:
+New placement drive announced by Infosys.
+
+Notification 2:
+Application deadline is approaching.
+
+Notification 3:
+Student shortlisted for technical interview.
+
+Notification 4:
+Placement application status updated.
