@@ -1,0 +1,14 @@
+Placement Application Form
+
+Student Name:
+Email:
+Phone Number:
+Company Name:
+Job Role:
+
+Validation:
+Student name is required.
+Email is required.
+Phone number must contain 10 digits.
+Company name is required.
+Job role is required.
