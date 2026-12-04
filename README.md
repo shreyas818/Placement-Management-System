@@ -1,4 +1,4 @@
-# Placement Management System
+# Placement Management System - Company Jobs
 
 This project manages student placement activities.
 
